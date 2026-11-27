@@ -2,7 +2,7 @@ TOKENS_DIR = 'tokens'
 
 # ── hero-sms.com (ранее smsactivate) ──────────────────────────────────────────
 DOMAIN_ACCOUNT_MAP_HERO_SMS = {
-    1:  {"domain": "smsactivate.biz",               "account": "y.sukhenko@rush-agency.ru"},
+    1:  {"domain": "smsactivate.biz",               "account": "rshcorporate1@gmail.com"},
     2:  {"domain": "sms-activate.us.com",            "account": "rshcorporate5@gmail.com"},
     3:  {"domain": "smsactivate2.com",               "account": "rshcorporate6@gmail.com"},
     4:  {"domain": "smsactivate.name",               "account": "rshcorporate7@gmail.com"},
@@ -10,8 +10,8 @@ DOMAIN_ACCOUNT_MAP_HERO_SMS = {
     6:  {"domain": "sms-activate-alternatives.com",  "account": "rshcorporate6@gmail.com"},
     7:  {"domain": "smsactivate.me",                 "account": "rshcorporate7@gmail.com"},
     8:  {"domain": "smsactivate.info",               "account": "rshcorporate7@gmail.com"},
-    9:  {"domain": "smsactivate2.us",                "account": "y.sukhenko@rush-agency.ru"},
-    10: {"domain": "smsactivate5.com",               "account": "y.sukhenko@rush-agency.ru"},
+    9:  {"domain": "smsactivate2.us",                "account": "rshcorporate3@gmail.com"},
+    10: {"domain": "smsactivate5.com",               "account": "rshcorporate3@gmail.com"},
     11: {"domain": "smsactivate.live",               "account": "rshcorporate4@gmail.com"},
     12: {"domain": "sms-activate.live",              "account": "rshcorporate4@gmail.com"},
     13: {"domain": "smsactivate.guru",               "account": "rshcorporate5@gmail.com"},
